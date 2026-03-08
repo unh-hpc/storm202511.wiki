@@ -1,22 +1,22 @@
-### geo_data_260202_1909.ipynb
+### 260202_1909
 - CTIM = 1.0.10
 - MOX = 15
 - SWFILE = auto
 - RCMCODE = none
 
-### geo_data_260202_1910.ipynb
+### 260202_1910
 - CTIM = 1.0.10
 - MOX = 15
 - SWFILE = auto
 - RCMCODE = rice
 
-### geo_data_260208_2348.ipynb
+### 260208_2348
 - CTIM = none
 - MOX = 15
 - SWFILE = auto
 - RCMCODE = none
 
-### geo_data_260208_2349.ipynb
+### 260208_2349
 - CTIM = ext (sigaa2 coupler)
 - MOX = 15
 - SWFILE = auto
